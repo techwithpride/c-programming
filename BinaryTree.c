@@ -86,7 +86,7 @@ int main(){
         printf("5.Exit \n");
         printf("Enter choice: ");
         scanf("%d",&choice);
-        switch(choice){
+         switch(choice){
             case 1:
               root=createTree();
               printf("Binary Tree created \n");
