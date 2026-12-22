@@ -15,4 +15,4 @@ int main(){
     printf("g = %ld\n", g);
     printf("f = %hd\n", f);
     return 0;
-}
+} 
