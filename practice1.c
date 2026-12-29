@@ -1,3 +1,5 @@
+//practice in c as Day-01
+
 //Declare variables as type and print with correct format specifier
 
 #include <stdio.h>
